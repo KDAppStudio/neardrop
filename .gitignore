@@ -1,0 +1,85 @@
+# ======================
+# MOBILE (React Native / Expo)
+# ======================
+
+# dependencies
+mobile/node_modules/
+
+# Expo
+.expo/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+
+# Native build folders
+mobile/ios/
+mobile/android/
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# TypeScript
+*.tsbuildinfo
+
+# ======================
+# DESKTOP (Python / PyQt6)
+# ======================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual environment
+desktop/venv/
+desktop/.venv/
+desktop/env/
+
+# PyInstaller output
+desktop/dist/
+desktop/build/
+
+# ======================
+# GENERAL
+# ======================
+
+# debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# env files
+.env
+.env*.local
+
+# Editor
+.vscode/settings.json
+*.pem
+
+# Secrets / signing
+*.keystore
+google-services.json
+GoogleService-Info.plist

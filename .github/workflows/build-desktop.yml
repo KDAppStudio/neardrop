@@ -1,0 +1,36 @@
+name: Build Desktop (Windows)
+
+on:
+  push:
+    tags:
+      - 'v*'          # triggers on v1.0.0, v1.1.0, etc.
+  workflow_dispatch:  # allows manual trigger from GitHub UI
+
+jobs:
+  build:
+    name: PyInstaller Build - Windows
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        working-directory: desktop
+        run: pip install -r requirements.txt
+
+      - name: Build .exe with PyInstaller
+        working-directory: desktop
+        run: pyinstaller --onefile --windowed --name ImageTransfer --icon assets/icon.ico main.py
+
+      - name: Upload .exe to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: desktop/dist/ImageTransfer.exe
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
