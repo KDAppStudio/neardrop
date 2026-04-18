@@ -107,6 +107,6 @@ Free
 1. Push this repo to GitHub
 2. Go to repo Settings → Pages → Source: main branch → /docs folder
 3. Your privacy policy URL will be:
-   `https://<your-username>.github.io/<repo-name>/privacy-policy.html`
+   `https://kdappstudio.github.io/neardrop/privacy-policy.html`
 4. Paste that URL in the Play Console under App content → Privacy policy
 ```
